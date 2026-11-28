@@ -700,7 +700,26 @@
             {
                 "semester_nummer": 11,
                 "erforderliche_ects": 5,
-                "modulzuordnungen": []
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Project: Digitalization and Automation Hackathon",
+                            "kurse": [
+                                {
+                                    "kursname": "Project: Digitalization and Automation Hackathon",
+                                    "kurscode": "DLBCCOEDAH01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PORTFOLIO"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 1
+                    }
+                ]
             },
             {
                 "semester_nummer": 12,
