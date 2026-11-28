@@ -1,0 +1,15 @@
+# Virtuelle Umgebungen
+.venv/
+venv/
+
+# Python-Zwischendateien
+__pycache__/
+*.pyc
+
+# IDE-Ordner
+.idea/
+.vscode/
+
+# Projektkonfiguration (nicht Teil der Abgabe)
+pyproject.toml
+uv.lock

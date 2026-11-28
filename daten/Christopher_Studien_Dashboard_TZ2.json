@@ -1,0 +1,836 @@
+{
+    "studierender": {
+        "name": "Christopher Solderer",
+        "matrikelnummer": "IU14168251"
+    },
+    "studienablaufplan": {
+        "studiengang": {
+            "bezeichnung": "B.Sc. Angewandte Künstliche Intelligenz",
+            "hochschule": "IU Internationale Hochschule",
+            "gesamte_ects": 180
+        },
+        "zeitmodell": "TEILZEIT_II",
+        "regelstudienzeit_monate": 72,
+        "wahlbereiche": [
+            {
+                "id": 1,
+                "daten": {
+                    "bezeichnung": "Wahlpflichtbereich D",
+                    "erforderliche_anzahl": 6
+                }
+            },
+            {
+                "id": 2,
+                "daten": {
+                    "bezeichnung": "Wahlpflichtbereich A",
+                    "erforderliche_anzahl": 2
+                }
+            },
+            {
+                "id": 3,
+                "daten": {
+                    "bezeichnung": "Wahlpflichtbereich B",
+                    "erforderliche_anzahl": 2
+                }
+            },
+            {
+                "id": 4,
+                "daten": {
+                    "bezeichnung": "Wahlpflichtbereich C",
+                    "erforderliche_anzahl": 2
+                }
+            }
+        ],
+        "semester": [
+            {
+                "semester_nummer": 1,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Artificial Intelligence",
+                            "kurse": [
+                                {
+                                    "kursname": "Artificial Intelligence",
+                                    "kurscode": "DLBDSEAIS01-01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Einführung in die Programmierung mit Python",
+                            "kurse": [
+                                {
+                                    "kursname": "Einführung in die Programmierung mit Python",
+                                    "kurscode": "DLBDSIPWP01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Mathematik: Analysis",
+                            "kurse": [
+                                {
+                                    "kursname": "Mathematik: Analysis",
+                                    "kurscode": "DLBBIMD01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 2,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Einführung in das wissenschaftliche Arbeiten für IT und Technik",
+                            "kurse": [
+                                {
+                                    "kursname": "Einführung in das wissenschaftliche Arbeiten für IT und Technik",
+                                    "kurscode": "DLBWIRITT01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "ADVANCED_WORKBOOK"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Projekt: Objektorientierte und funktionale Programmierung mit Python",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: Objektorientierte und funktionale Programmierung mit Python",
+                                    "kurscode": "DLBDSOOFPP01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PORTFOLIO"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Kollaboratives Arbeiten",
+                            "kurse": [
+                                {
+                                    "kursname": "Kollaboratives Arbeiten",
+                                    "kurscode": "DLBKA01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "FACHPRAESENTATION"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 1
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 3,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Mathematik: Lineare Algebra",
+                            "kurse": [
+                                {
+                                    "kursname": "Mathematik: Lineare Algebra",
+                                    "kurscode": "DLBBIM01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Statistik - Wahrscheinlichkeit und deskriptive Statistik",
+                            "kurse": [
+                                {
+                                    "kursname": "Statistik - Wahrscheinlichkeit und deskriptive Statistik",
+                                    "kurscode": "DLBDSSPDS01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR",
+                                        "ADVANCED_WORKBOOK"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Statistik - Induktive Statistik",
+                            "kurse": [
+                                {
+                                    "kursname": "Statistik - Induktive Statistik",
+                                    "kurscode": "DLBDSSIS01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 4,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Einführung in NLP",
+                            "kurse": [
+                                {
+                                    "kursname": "Einführung in NLP",
+                                    "kurscode": "DLBAIINLP01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Projekt: NLP",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: NLP",
+                                    "kurscode": "DLBAIPNLP01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PROJEKTBERICHT"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Projekt: AI Fluency - Einführung in die generative KI",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: AI Fluency - Einführung in die generative KI",
+                                    "kurscode": "DLBPKIEKPT01-01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PORTFOLIO"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 1
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 5,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Maschinelles Lernen - Supervised Learning",
+                            "kurse": [
+                                {
+                                    "kursname": "Maschinelles Lernen - Supervised Learning",
+                                    "kurscode": "DLBDSMLSL01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Maschinelles Lernen - Unsupervised Learning und Feature Engineering",
+                            "kurse": [
+                                {
+                                    "kursname": "Maschinelles Lernen - Unsupervised Learning und Feature Engineering",
+                                    "kurscode": "DLBDSMLUSL01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "FALLSTUDIE"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Neuronale Netze und Deep Learning",
+                            "kurse": [
+                                {
+                                    "kursname": "Neuronale Netze und Deep Learning",
+                                    "kurscode": "DLBDSNNDL01-01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "FACHPRAESENTATION"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 6,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Einführung in Computer Vision",
+                            "kurse": [
+                                {
+                                    "kursname": "Einführung in Computer Vision",
+                                    "kurscode": "DLBAIICV01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Projekt: Computer Vision",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: Computer Vision",
+                                    "kurscode": "DLBAIPCV01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PROJEKTBERICHT"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Digitale Business-Modelle",
+                            "kurse": [
+                                {
+                                    "kursname": "Digitale Business-Modelle",
+                                    "kurscode": "DLBLODB01-01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 1
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 7,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Einführung in das Reinforcement Learning",
+                            "kurse": [
+                                {
+                                    "kursname": "Einführung in das Reinforcement Learning",
+                                    "kurscode": "DLBAIIRL01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Einführung in Datenschutz und IT-Sicherheit",
+                            "kurse": [
+                                {
+                                    "kursname": "Einführung in Datenschutz und IT-Sicherheit",
+                                    "kurscode": "DLBISIC01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Cloud Computing",
+                            "kurse": [
+                                {
+                                    "kursname": "Cloud Computing",
+                                    "kurscode": "DLBDSCC01-01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 8,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Seminar: Ethische Innovation",
+                            "kurse": [
+                                {
+                                    "kursname": "Seminar: Ethische Innovation",
+                                    "kurscode": "DLBAIBESEI01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "SEMINARARBEIT"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Projekt: Cloud Programming",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: Cloud Programming",
+                                    "kurscode": "DLBSEPCP01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PORTFOLIO"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Projekt: Digitale Business-Modelle",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: Digitale Business-Modelle",
+                                    "kurscode": "DLBWPPDBM01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PROJEKTBERICHT"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 1
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 9,
+                "erforderliche_ects": 30,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Projekt: Edge AI",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: Edge AI",
+                                    "kurscode": "DLBAIPEAI01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PROJEKTBERICHT"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    },
+                    {
+                        "modul": {
+                            "modulname": "IT-Architekturmanagement",
+                            "kurse": [
+                                {
+                                    "kursname": "IT-Architekturmanagement",
+                                    "kurscode": "IAMG01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 2
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Ethik und Nachhaltigkeit in der IT",
+                            "kurse": [
+                                {
+                                    "kursname": "Ethik und Nachhaltigkeit in der IT",
+                                    "kurscode": "DLBSEPENIT01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "FALLSTUDIE"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 2
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Embedded Systems",
+                            "kurse": [
+                                {
+                                    "kursname": "Embedded Systems",
+                                    "kurscode": "DLBROES01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 3
+                    },
+                    {
+                        "modul": {
+                            "modulname": "User Experience",
+                            "kurse": [
+                                {
+                                    "kursname": "User Experience",
+                                    "kurscode": "DLBMIUEX01-01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 3
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Projekt: Generative KI im Unternehmenskontext",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: Generative KI im Unternehmenskontext",
+                                    "kurscode": "DLBFMPGKIU01",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PORTFOLIO"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 1
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 10,
+                "erforderliche_ects": 15,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Advanced Data Analysis",
+                            "kurse": [
+                                {
+                                    "kursname": "Advanced Data Analysis",
+                                    "kurscode": "DLBDSEDA01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "KLAUSUR"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 4
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Projekt: Datenanalyse",
+                            "kurse": [
+                                {
+                                    "kursname": "Projekt: Datenanalyse",
+                                    "kurscode": "DLBDSEDA02_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "PORTFOLIO"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "WAHLPFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": 4
+                    },
+                    {
+                        "modul": {
+                            "modulname": "Model Engineering",
+                            "kurse": [
+                                {
+                                    "kursname": "Model Engineering",
+                                    "kurscode": "DLBDSME01_D",
+                                    "ects": 5,
+                                    "pruefungsleistungen": [
+                                        "FALLSTUDIE"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    }
+                ]
+            },
+            {
+                "semester_nummer": 11,
+                "erforderliche_ects": 5,
+                "modulzuordnungen": []
+            },
+            {
+                "semester_nummer": 12,
+                "erforderliche_ects": 10,
+                "modulzuordnungen": [
+                    {
+                        "modul": {
+                            "modulname": "Bachelorarbeit",
+                            "kurse": [
+                                {
+                                    "kursname": "Bachelorarbeit",
+                                    "kurscode": "BBAK01",
+                                    "ects": 9,
+                                    "pruefungsleistungen": [
+                                        "BACHELORARBEIT"
+                                    ]
+                                },
+                                {
+                                    "kursname": "Kolloquium",
+                                    "kurscode": "BBAK02",
+                                    "ects": 1,
+                                    "pruefungsleistungen": [
+                                        "KOLLOQUIUM"
+                                    ]
+                                }
+                            ]
+                        },
+                        "art": "PFLICHT",
+                        "reihenfolge": null,
+                        "wahlbereich_id": null
+                    }
+                ]
+            }
+        ]
+    },
+    "einschreibedatum": "2026-05-20",
+    "geplantes_abschlussdatum": "2030-05-01",
+    "tatsaechliches_abschlussdatum": null,
+    "gewaehlte_wahlmodule": [],
+    "zusatzkurse": [],
+    "belegungen": [
+        {
+            "kurscode": "DLBDSEAIS01-01_D",
+            "art": "REGULAER",
+            "anerkennungsnote": null,
+            "belegungsdatum": "2026-06-01",
+            "pruefungsform": "KLAUSUR",
+            "startdatum": "2026-06-02",
+            "pruefungsversuche": [
+                {
+                    "eintrags_id": 1,
+                    "versuchsnummer": 1,
+                    "note": 1.7,
+                    "abgabedatum": "2026-06-24",
+                    "abgabetermin": null,
+                    "deaktivierungsgrund": "BEWERTET"
+                }
+            ]
+        },
+        {
+            "kurscode": "DLBDSIPWP01_D",
+            "art": "REGULAER",
+            "anerkennungsnote": null,
+            "belegungsdatum": "2026-07-01",
+            "pruefungsform": "KLAUSUR",
+            "startdatum": "2026-07-02",
+            "pruefungsversuche": [
+                {
+                    "eintrags_id": 1,
+                    "versuchsnummer": 1,
+                    "note": 2.3,
+                    "abgabedatum": "2026-07-23",
+                    "abgabetermin": null,
+                    "deaktivierungsgrund": "BEWERTET"
+                }
+            ]
+        },
+        {
+            "kurscode": "DLBWIRITT01",
+            "art": "REGULAER",
+            "anerkennungsnote": null,
+            "belegungsdatum": "2026-09-01",
+            "pruefungsform": "ADVANCED_WORKBOOK",
+            "startdatum": "2026-09-02",
+            "pruefungsversuche": [
+                {
+                    "eintrags_id": 1,
+                    "versuchsnummer": 1,
+                    "note": 2.0,
+                    "abgabedatum": "2026-09-23",
+                    "abgabetermin": null,
+                    "deaktivierungsgrund": "BEWERTET"
+                }
+            ]
+        },
+        {
+            "kurscode": "DLBBIMD01",
+            "art": "REGULAER",
+            "anerkennungsnote": null,
+            "belegungsdatum": "2026-10-01",
+            "pruefungsform": null,
+            "startdatum": "2026-10-02",
+            "pruefungsversuche": []
+        },
+        {
+            "kurscode": "DLBDSOOFPP01_D",
+            "art": "REGULAER",
+            "anerkennungsnote": null,
+            "belegungsdatum": "2026-11-01",
+            "pruefungsform": "PORTFOLIO",
+            "startdatum": "2026-11-02",
+            "pruefungsversuche": [
+                {
+                    "eintrags_id": 1,
+                    "versuchsnummer": 1,
+                    "note": null,
+                    "abgabedatum": "2026-11-20",
+                    "abgabetermin": null,
+                    "deaktivierungsgrund": null
+                }
+            ]
+        },
+        {
+            "kurscode": "DLBDSSPDS01_D",
+            "art": "REGULAER",
+            "anerkennungsnote": null,
+            "belegungsdatum": "2026-11-24",
+            "pruefungsform": null,
+            "startdatum": null,
+            "pruefungsversuche": []
+        }
+    ]
+}
