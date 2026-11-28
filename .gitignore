@@ -13,3 +13,7 @@ __pycache__/
 # Projektkonfiguration (nicht Teil der Abgabe)
 pyproject.toml
 uv.lock
+
+# Abgabe-Dokumente gehoeren nicht ins Code-Repository
+*.pdf
+*.docx
